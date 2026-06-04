@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Contact | Aarogya Rasa{% endblock %}
+
+{% block content %}
+<div class="container animate">
+    <h1 class="page-title">Reserve Your Table</h1>
+    <p class="page-subtitle">Join us for an unforgettable dining experience.</p>
+
+    <div class="content-wrapper">
+        <p style="text-align: center;">To ensure the highest quality of service and food preparation, we highly
+            recommend making a reservation in advance.</p>
+
+        <div class="contact-info">
+            <div class="contact-card">
+                <h3 style="color: var(--color-green); margin-bottom: 1rem;">Location</h3>
+                <p>123 Serenity Boulevard<br>Culinary District, Cityville 10001</p>
+            </div>
+            <div class="contact-card">
+                <h3 style="color: var(--color-saffron); margin-bottom: 1rem;">Hours & Contact</h3>
+                <p>Mon - Sun: 11:30 AM - 10:30 PM<br>reservations@aarogyarasa.com<br>+1 (555) 123-4567</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <button class="btn" onclick="alert('Reservation system coming soon!')">Book a Table Online</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

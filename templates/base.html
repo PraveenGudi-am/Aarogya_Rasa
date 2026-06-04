@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Aarogya Rasa{% endblock %}</title>
+    <!-- Google Fonts for typography -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="description"
+        content="Aarogya Rasa - Premium pure vegetarian and vegan dining inspired by global top cuisines, featuring healthy, flavorful dishes.">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="{{ url_for('index') }}">
+                <h1>Aarogya Rasa</h1>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('index') }}">Home</a></li>
+            <li><a href="{{ url_for('menu') }}">Curated Menu</a></li>
+            <li><a href="{{ url_for('about') }}">Philosophy</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Aarogya Rasa</div>
+            <p class="footer-text">Healthful Flavor. Pure Vegetarian & Vegan Excellence.</p>
+            <p class="footer-text">&copy; 2026 Aarogya Rasa. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

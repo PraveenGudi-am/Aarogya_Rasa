@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block title %}Curated Menu | Aarogya Rasa{% endblock %}
+
+{% block content %}
+<div class="container animate">
+    <h1 class="page-title">The Curated Experience</h1>
+    <p class="page-subtitle">A collection of 60 signature masterpieces inspired by the pinnacle of global vegetarian
+        dining.</p>
+
+    <div class="menu-section">
+        <h2 class="menu-section-title">Appetizers & Small Plates</h2>
+        <div class="menu-grid">
+            {% for item in menu.appetizers %}
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span class="menu-item-name">{{ item.name }}</span>
+                    <span class="menu-item-price">${{ "%.2f"|format(item.price) }}</span>
+                </div>
+                <div class="menu-item-origin">{{ item.restaurant }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="menu-section animate" style="animation-delay: 0.2s;">
+        <h2 class="menu-section-title">Soups & Salads</h2>
+        <div class="menu-grid">
+            {% for item in menu.soups_and_salads %}
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span class="menu-item-name">{{ item.name }}</span>
+                    <span class="menu-item-price">${{ "%.2f"|format(item.price) }}</span>
+                </div>
+                <div class="menu-item-origin">{{ item.restaurant }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="menu-section animate" style="animation-delay: 0.4s;">
+        <h2 class="menu-section-title">Main Courses</h2>
+        <div class="menu-grid">
+            {% for item in menu.main_courses %}
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span class="menu-item-name">{{ item.name }}</span>
+                    <span class="menu-item-price">${{ "%.2f"|format(item.price) }}</span>
+                </div>
+                <div class="menu-item-origin">{{ item.restaurant }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="menu-section animate" style="animation-delay: 0.6s;">
+        <h2 class="menu-section-title">Desserts</h2>
+        <div class="menu-grid">
+            {% for item in menu.desserts %}
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span class="menu-item-name">{{ item.name }}</span>
+                    <span class="menu-item-price">${{ "%.2f"|format(item.price) }}</span>
+                </div>
+                <div class="menu-item-origin">{{ item.restaurant }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}

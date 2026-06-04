@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Aarogya Rasa{% endblock %}
+
+{% block content %}
+<section class="hero animate">
+    <h1>Experience True <span>Aarogya</span></h1>
+    <p>Discover a curated selection of the world's finest vegetarian and vegan gastronomy, crafted to nurture both body
+        and soul with 'Healthful Flavor'.</p>
+    <div class="hero-buttons">
+        <a href="{{ url_for('menu') }}" class="btn">Explore the Menu</a>
+        <a href="{{ url_for('contact') }}" class="btn btn-secondary">Reserve a Table</a>
+    </div>
+</section>
+
+<div class="container animate" style="animation-delay: 0.2s;">
+    <h2 class="page-title">A Global Inspiration</h2>
+    <p class="page-subtitle">We have sought inspiration from the globe's top 20 plant-based restaurants to bring you 60
+        signature dishes, elevated through our holistic approach.</p>
+
+    <div class="menu-grid" style="grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+        <div class="contact-card" style="border-top: 4px solid var(--color-saffron);">
+            <h3>Saffron Sunrise</h3>
+            <p style="margin-top: 1rem; color: var(--color-text-light);">Energizing and pure, representing courage and
+                sacrifice.</p>
+        </div>
+        <div class="contact-card"
+            style="border-top: 4px solid var(--color-white); box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+            <h3>White Purity</h3>
+            <p style="margin-top: 1rem; color: var(--color-text-light);">Peace, truth, and harmony with nature's
+                ingredients.</p>
+        </div>
+        <div class="contact-card" style="border-top: 4px solid var(--color-green);">
+            <h3>Green Vitality</h3>
+            <p style="margin-top: 1rem; color: var(--color-text-light);">Faith and chivalry, bringing life and health to
+                the plate.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
